@@ -1,0 +1,6 @@
+{
+  "name": "Roldbloom — Fruits, Nuts & Cacao",
+  "description": "A five-section interactive scroll story for Roldbloom artisanal fruit and nut chocolate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
